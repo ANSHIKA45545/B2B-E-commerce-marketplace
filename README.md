@@ -104,3 +104,11 @@ com.jumptoil.shipping
 - The assignment includes exception handling for invalid IDs and missing entities.
 - Distances are calculated using Haversine formula.
 - Shipping cost is dynamically calculated based on product weight and transport mode.
+
+## Future Improvements
+- Add unit tests for all APIs.
+- Implement authentication and authorization for sellers and customers.
+- Improve shipping cost calculations with real-time traffic or courier APIs.
+- Add more transport modes or dynamic pricing based on weight/volume.
+
+ -> Anshika Yadav
